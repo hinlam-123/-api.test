@@ -1,6 +1,4 @@
 import requests
-url = 'https://jsonplaceholder.typicode.com/users/1'
-response = requests.get(url, timeout=10)
 
 def get_user(user_id):
     url = f'https://jsonplaceholder.typicode.com/users/{user_id}'
@@ -9,4 +7,4 @@ def get_user(user_id):
         return response.text
     return None
 
-
+#123456
